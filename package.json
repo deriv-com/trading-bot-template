@@ -199,7 +199,7 @@
                 "argparse": "^2.0.1"
             }
         },
-        "websocket-driver": "0.7.5",
+        "websocket-driver": "0.8.3",
         "http-proxy-middleware": "2.0.10",
         "launch-editor": "2.14.2",
         "serialize-javascript": "7.1.3",
